@@ -1,0 +1,16 @@
+Transcription of the supplied Wazuh Ruleset Test output (synthetic lab input)
+Phase 2: Completed decoding.
+    name: 'json'
+    win.system.eventID: '4625'
+    win.eventdata.targetUserName: 'LAB-Simulation'
+Phase 3: Completed filtering (rules).
+    id: '100101'
+    level: '10'
+    description: 'SentinelForge: Simulated repeated authentication failures'
+    groups: '["sentinelforge","simulation"]'
+    firedtimes: '1'
+    frequency: '5'
+    mail: 'false'
+Alert to be generated.
+
+This is an isolated synthetic rule test, not a live endpoint alert.
